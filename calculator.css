@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+body{
+    background-color: #A91D3A;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    font-family: "Afacad Flux";
+}
+.calculator{
+    background-color:  black;
+    width:25%;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    font-family: "Afacad Flux";
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+.elements{
+    text-align: center;
+}
+.elements input{
+    font-family: "Afacad Flux";
+    width: 50px;
+    height: 50px;
+    border: 0;
+    outline: 0;
+    margin: 10px;
+    font-weight: 800;
+    border-radius: 10px;
+    background-color: #A91D3A;
+    color: black;
+    cursor: pointer;
+    font-size: 18px;
+}
+.calculator .display{
+    border: 0;
+    outline: 0;
+    font-weight: 700;
+    width: 75%;
+    border-radius: 10px;
+    height: 20px;
+    padding: 15px;
+    font-size: 25px;
+    margin: 20px 25px;
+    color: black;
+    text-align: end;
+    background-color:  #A91D3A;
+    font-family: "Afacad Flux";
+}
+.display::-webkit-outer-spin-button,
+.display::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+.calculator .elements .equal{
+    width: 118px; 
+    font-size: 18px;
+    background-color: #4bc322;
+}
+@media screen and (max-width: 1025px){
+    body{
+        background-color:  #A91D3A;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+        font-family: "Afacad Flux";
+    }
+    .calculator{
+        background-color:  black;
+        width:350px;
+        border-radius: 10px;
+        padding-bottom: 10px;
+        font-family: "Afacad Flux";
+        margin: 10px;
+    }
+    .elements{
+        text-align: center;
+    }
+    .elements input{
+        width: 50px;
+        height: 50px;
+        border: 0;
+        outline: 0;
+        margin: 10px;
+        font-weight: 800;
+        border-radius: 10px;
+        background-color:  #A91D3A;
+        color: black;
+        cursor: pointer;
+        font-size: 25px;
+    }
+    .calculator .display{
+        border: 0;
+        outline: 0;
+        font-weight: 700;
+        width: 80%;
+        height: 30px;
+        padding: 15px;
+        font-size: 25px;
+        color: black;
+        text-align: end;
+        background-color:  #A91D3A;
+    }
+    .display::-webkit-outer-spin-button,
+    .display::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+     margin: 0;
+    }
+    .calculator .elements .equal{
+        width: 118px; 
+        font-size: 18px;
+        background-color: #4bc322;
+    }
+}
+@media screen and (max-width: 750px){
+    body{
+        background-color:  #A91D3A;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+        align-items: center;
+        font-family: "Afacad Flux";
+    }
+    .calculator{
+        background-color:  black;
+        width:310px;
+        border-radius: 10px;
+        padding-bottom: 10px;
+        font-family: "Afacad Flux";
+        margin: 10px;
+    }
+    .elements{
+        text-align: center;
+    }
+    .elements input{
+        width: 40px;
+        height: 40px;
+        border: 0;
+        outline: 0;
+        margin: 10px;
+        font-weight: 800;
+        border-radius: 10px;
+        background-color:  #A91D3A;
+        color: black;
+        cursor: pointer;
+        font-size: 20px;
+    }
+    .calculator .display{
+        border: 0;
+        outline: 0;
+        font-weight: 700;
+        width: 75%;
+        height: 20px;
+        padding: 15px;
+        font-size: 20px;
+        color: black;
+        text-align: end;
+        background-color:  #A91D3A;
+    }
+    .display::-webkit-outer-spin-button,
+    .display::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+     margin: 0;
+    }
+    .calculator .elements .equal{
+        width: 100px; 
+        font-size: 18px;
+        background-color: #4bc322;
+    }
+}
